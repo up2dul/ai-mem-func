@@ -8,4 +8,5 @@ dependencies = [
     "dotenv>=0.9.9",
     "openai>=1.99.6",
     "ruff>=0.12.9",
+    "tavily-python>=0.7.11",
 ]
